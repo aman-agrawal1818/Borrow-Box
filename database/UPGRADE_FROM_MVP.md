@@ -1,0 +1,2 @@
+# Existing MVP database
+The V2 schema is intended for a NEW database. If reusing the existing MVP database, do not import `schema.sql` blindly: `users`, `items`, `categories` and `borrow_requests` already exist with incompatible columns and constraints. Take a full backup first, then have a database administrator apply a reviewed migration that adds the V2 fields and creates the new tables. Do not drop the existing tables; they contain user data and booking history.
