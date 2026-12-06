@@ -1,0 +1,1 @@
+</main><footer class="footer"><div class="brand">BORROW<span>BOX</span></div><p>Access, don't own. Share more, waste less.</p><small>Use safe public handover locations. Do not share sensitive details publicly.</small></footer><script>window.BB_BASE=<?=json_encode(BASE_URL)?>;</script><script src="<?=url('assets/js/app.js')?>"></script></body></html>
